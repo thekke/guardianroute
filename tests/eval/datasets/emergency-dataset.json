@@ -1,0 +1,144 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "medical_cardiac_arrest",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Cardiac arrest reported near Camperdown NSW 2050, CPR in progress by bystander."}]
+      }
+    },
+    {
+      "eval_case_id": "medical_head_trauma",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "An elderly person fell down the stairs and has severe head bleeding, semi-conscious at University of Sydney."}]
+      }
+    },
+    {
+      "eval_case_id": "medical_allergic_reaction",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Severe allergic reaction with swelling and difficulty breathing reported near Camperdown Park."}]
+      }
+    },
+    {
+      "eval_case_id": "medical_sprained_ankle",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Adult male reports sprained ankle after tripping on pavement near Missenden Rd."}]
+      }
+    },
+    {
+      "eval_case_id": "fire_chemical_warehouse",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Major chemical fire in a commercial warehouse near Parramatta Rd, multiple trapped occupants, explosions heard."}]
+      }
+    },
+    {
+      "eval_case_id": "fire_structural_kitchen",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Kitchen fire spreading to structural beams in a two-story residence near Camperdown NSW 2050."}]
+      }
+    },
+    {
+      "eval_case_id": "fire_electrical_lobby",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Electrical box sparking and emitting thick black smoke in an apartment lobby near Carillon Ave."}]
+      }
+    },
+    {
+      "eval_case_id": "fire_bin_park",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Small public trash bin fire in a park, smoke visible but currently contained near Camperdown."}]
+      }
+    },
+    {
+      "eval_case_id": "traffic_multi_rollover",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Multi-vehicle collision on Parramatta Rd with vehicle rollover, multiple passengers trapped inside."}]
+      }
+    },
+    {
+      "eval_case_id": "traffic_pedestrian_hit",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Car hit a pedestrian on Missenden Rd, patient is unresponsive on the road, traffic is blocked."}]
+      }
+    },
+    {
+      "eval_case_id": "traffic_rear_end",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Two-car rear-end collision blocking the left lane, minor injuries reported near King St."}]
+      }
+    },
+    {
+      "eval_case_id": "traffic_fender_bender",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Fender bender with no injuries, vehicles moved to shoulder near Camperdown NSW 2050."}]
+      }
+    },
+    {
+      "eval_case_id": "police_bank_robbery",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Armed robbery in progress at a local bank with hostages, suspect armed with a handgun near Parramatta Rd."}]
+      }
+    },
+    {
+      "eval_case_id": "police_domestic_dispute",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Domestic dispute with verbal aggression and threats of violence, neighbors report loud screaming."}]
+      }
+    },
+    {
+      "eval_case_id": "police_trespassing",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Vandalism and trespassing in progress at a construction site near University of Sydney, two suspects visible."}]
+      }
+    },
+    {
+      "eval_case_id": "police_noise_complaint",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Noise complaint regarding a loud college house party with music vibrating walls near Camperdown NSW 2050."}]
+      }
+    },
+    {
+      "eval_case_id": "rescue_trench_collapse",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Trench collapse at a construction site, worker buried up to waist under unstable soil near Camperdown."}]
+      }
+    },
+    {
+      "eval_case_id": "rescue_elevator_trapped",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Elevator malfunction with 5 people trapped inside a high-rise office building, panic reported."}]
+      }
+    },
+    {
+      "eval_case_id": "rescue_storm_drain",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Dog stuck high in a dangerous storm drain structure, deep concrete walls, water rising slowly."}]
+      }
+    },
+    {
+      "eval_case_id": "rescue_child_car_lockout",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Accidental lockout of child inside a car on a hot day, keys left inside, child is conscious."}]
+      }
+    }
+  ]
+}

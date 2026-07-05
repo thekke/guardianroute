@@ -1,0 +1,1504 @@
+{
+  "eval_cases": [
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Cardiac arrest reported near Camperdown NSW 2050, CPR in progress by bystander."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Incident Response Playbook: INC-001 - Medical**\n\n**Incident Details:**\n*   **ID:** INC-001\n*   **Category:** Medical\n*   **Description:** Cardiac arrest reported near Camperdown NSW 2050, CPR in progress by bystander.\n*   **Dispatched Units:** Ambulance A, Ambulance B, Fire Engine 1\n\n---\n\n**Crisis Response Directives:**\n\n1.  **Ambulance A & Fire Engine 1 (Initial Response & Primary Assessment):** Upon arrival, Ambulance A assumes immediate patient primary assessment, takes over/initiates high-quality CPR, and establishes initial airway management. Fire Engine 1 secures the immediate scene perimeter, ensures safe access for medical personnel, and prepares to assist with patient handling or equipment deployment.\n2.  **Ambulance A & B (Life Support & Stabilization):** Ambulance A and B jointly establish advanced life support (ALS) protocols, including defibrillation, advanced airway, vascular access, and medication administration, focusing on achieving return of spontaneous circulation (ROSC) and patient stabilization. Fire Engine 1 provides additional personnel for CPR rotation, equipment support, and maintains scene integrity.\n3.  **Ambulance A & B (Transport Coordination):** Ambulance A and B prepare the patient for rapid, controlled transport to the nearest appropriate medical facility, ensuring continuous life support. Ambulance A coordinates with the receiving hospital for immediate handover. Fire Engine 1 assists with patient transfer to the ambulance and ensures clear egress from the scene.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "medical_cardiac_arrest",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Critical\n• **Category**: Medical\n• **Recommended Units**: Ambulance A, Ambulance B, Fire Engine 1\n• **Rationale**: Cardiac arrest is a critical medical emergency requiring immediate advanced life support from multiple medical and first responder units.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**, • **Ambulance B**, • **Fire Engine 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Incident Response Playbook: INC-001 - Medical**\n\n**Incident Details:**\n*   **ID:** INC-001\n*   **Category:** Medical\n*   **Description:** Cardiac arrest reported near Camperdown NSW 2050, CPR in progress by bystander.\n*   **Dispatched Units:** Ambulance A, Ambulance B, Fire Engine 1\n\n---\n\n**Crisis Response Directives:**\n\n1.  **Ambulance A & Fire Engine 1 (Initial Response & Primary Assessment):** Upon arrival, Ambulance A assumes immediate patient primary assessment, takes over/initiates high-quality CPR, and establishes initial airway management. Fire Engine 1 secures the immediate scene perimeter, ensures safe access for medical personnel, and prepares to assist with patient handling or equipment deployment.\n2.  **Ambulance A & B (Life Support & Stabilization):** Ambulance A and B jointly establish advanced life support (ALS) protocols, including defibrillation, advanced airway, vascular access, and medication administration, focusing on achieving return of spontaneous circulation (ROSC) and patient stabilization. Fire Engine 1 provides additional personnel for CPR rotation, equipment support, and maintains scene integrity.\n3.  **Ambulance A & B (Transport Coordination):** Ambulance A and B prepare the patient for rapid, controlled transport to the nearest appropriate medical facility, ensuring continuous life support. Ambulance A coordinates with the receiving hospital for immediate handover. Fire Engine 1 assists with patient transfer to the ambulance and ensures clear egress from the scene.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "An elderly person fell down the stairs and has severe head bleeding, semi-conscious at University of Sydney."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (MEDICAL)**\n\n1.  **Scene Safety & Access (All Units):**\n    *   **Fire Engine 1:** Establish immediate scene control, secure a safe perimeter, and ensure clear access pathways for all responders. Assess for any structural instability or secondary hazards.\n    *   **Rescue Squad 1:** Conduct a rapid assessment of the patient's immediate surroundings for entrapment or access impediments. Prepare for potential patient extrication or stabilization of the environment.\n    *   **Ambulance A:** Stage safely, then proceed directly to the patient's location once the scene is deemed secure by Fire/Rescue, prioritizing rapid patient contact.\n\n2.  **Patient Assessment & Life Support (Ambulance A, supported by Rescue Squad 1):**\n    *   **Ambulance A:** Initiate immediate primary assessment (ABCDE), control severe head bleeding with direct pressure, establish C-spine precautions, and administer high-flow oxygen. Begin advanced life support protocols for a semi-conscious trauma patient.\n    *   **Rescue Squad 1:** Provide immediate assistance to Ambulance A for patient access, packaging, and stabilization. Be prepared to assist with manual stabilization, lifting, and moving the patient.\n\n3.  **Trauma Transport & Coordination (Ambulance A, supported by Fire Engine 1 & Rescue Squad 1):**\n    *   **Ambulance A:** Rapidly prepare the patient for trauma transport, communicate patient status and estimated time of arrival (ETA) to the nearest appropriate trauma center.\n    *   **Fire Engine 1 & Rescue Squad 1:** Facilitate the swift and safe transfer of the patient from the incident site to Ambulance A, ensuring a clear and unobstructed path for egress. Maintain scene control until patient departure.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "medical_head_trauma",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Critical\n• **Category**: Medical\n• **Recommended Units**: Ambulance A, Fire Engine 1, Rescue Squad 1\n• **Rationale**: An elderly patient with severe head trauma and altered consciousness requires immediate advanced medical care, additional first responder support, and potential extrication assistance.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**, • **Fire Engine 1**, • **Rescue Squad 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (MEDICAL)**\n\n1.  **Scene Safety & Access (All Units):**\n    *   **Fire Engine 1:** Establish immediate scene control, secure a safe perimeter, and ensure clear access pathways for all responders. Assess for any structural instability or secondary hazards.\n    *   **Rescue Squad 1:** Conduct a rapid assessment of the patient's immediate surroundings for entrapment or access impediments. Prepare for potential patient extrication or stabilization of the environment.\n    *   **Ambulance A:** Stage safely, then proceed directly to the patient's location once the scene is deemed secure by Fire/Rescue, prioritizing rapid patient contact.\n\n2.  **Patient Assessment & Life Support (Ambulance A, supported by Rescue Squad 1):**\n    *   **Ambulance A:** Initiate immediate primary assessment (ABCDE), control severe head bleeding with direct pressure, establish C-spine precautions, and administer high-flow oxygen. Begin advanced life support protocols for a semi-conscious trauma patient.\n    *   **Rescue Squad 1:** Provide immediate assistance to Ambulance A for patient access, packaging, and stabilization. Be prepared to assist with manual stabilization, lifting, and moving the patient.\n\n3.  **Trauma Transport & Coordination (Ambulance A, supported by Fire Engine 1 & Rescue Squad 1):**\n    *   **Ambulance A:** Rapidly prepare the patient for trauma transport, communicate patient status and estimated time of arrival (ETA) to the nearest appropriate trauma center.\n    *   **Fire Engine 1 & Rescue Squad 1:** Facilitate the swift and safe transfer of the patient from the incident site to Ambulance A, ensuring a clear and unobstructed path for egress. Maintain scene control until patient departure.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Severe allergic reaction with swelling and difficulty breathing reported near Camperdown Park."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (MEDICAL)**\n\n**Incident Description:** Severe allergic reaction with swelling and difficulty breathing reported near Camperdown Park.\n\n---\n\n1.  **Scene Safety & Primary Assessment:**\n    *   **Ambulance A & B:** Upon arrival, immediately establish scene safety, conduct rapid primary assessment (ABCDE) of the patient, and initiate basic life support protocols for severe allergic reaction.\n    *   **Fire Engine 1:** Secure the immediate incident perimeter, ensure safe access and egress for medical units, and stage for potential support operations.\n\n2.  **Advanced Life Support & Stabilization:**\n    *   **Ambulance A & B:** Administer advanced life support interventions as per anaphylaxis protocol (e.g., epinephrine, airway management, IV access), continuously monitor vital signs, and stabilize the patient's condition.\n    *   **Fire Engine 1:** Maintain scene control, provide lighting or equipment support as directed by medical units, and prepare for patient movement assistance.\n\n3.  **Transport Preparation & Coordination:**\n    *   **Ambulance A & B:** Prepare the patient for rapid transport to the nearest appropriate medical facility, transmit a detailed patient report to the receiving hospital, and coordinate efficient transport logistics.\n    *   **Fire Engine 1:** Ensure clear egress for the ambulance, assist with patient loading as required, and stand down upon medical unit departure or Incident Command directive.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "medical_allergic_reaction",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Critical\n• **Category**: Medical\n• **Recommended Units**: Ambulance A, Ambulance B, Fire Engine 1\n• **Rationale**: A severe allergic reaction with difficulty breathing is a critical medical emergency requiring immediate advanced life support, transport, and first responder assistance.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**, • **Ambulance B**, • **Fire Engine 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (MEDICAL)**\n\n**Incident Description:** Severe allergic reaction with swelling and difficulty breathing reported near Camperdown Park.\n\n---\n\n1.  **Scene Safety & Primary Assessment:**\n    *   **Ambulance A & B:** Upon arrival, immediately establish scene safety, conduct rapid primary assessment (ABCDE) of the patient, and initiate basic life support protocols for severe allergic reaction.\n    *   **Fire Engine 1:** Secure the immediate incident perimeter, ensure safe access and egress for medical units, and stage for potential support operations.\n\n2.  **Advanced Life Support & Stabilization:**\n    *   **Ambulance A & B:** Administer advanced life support interventions as per anaphylaxis protocol (e.g., epinephrine, airway management, IV access), continuously monitor vital signs, and stabilize the patient's condition.\n    *   **Fire Engine 1:** Maintain scene control, provide lighting or equipment support as directed by medical units, and prepare for patient movement assistance.\n\n3.  **Transport Preparation & Coordination:**\n    *   **Ambulance A & B:** Prepare the patient for rapid transport to the nearest appropriate medical facility, transmit a detailed patient report to the receiving hospital, and coordinate efficient transport logistics.\n    *   **Fire Engine 1:** Ensure clear egress for the ambulance, assist with patient loading as required, and stand down upon medical unit departure or Incident Command directive.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Adult male reports sprained ankle after tripping on pavement near Missenden Rd."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Incident Response Playbook: INC-001 (Medical)**\n\n**Dispatched Unit:** Ambulance A\n\n1.  **On-Scene Assessment & Safety:** Upon arrival, ensure scene safety. Immediately conduct a primary assessment (ABCDE) of the patient, followed by a focused physical examination of the reported injury.\n2.  **Injury Stabilization & Pain Management:** Stabilize the injured ankle using appropriate splinting/immobilization techniques. Administer pain relief as indicated by patient assessment and local protocols.\n3.  **Transport Preparation & Destination Coordination:** Prepare the patient for transport. Coordinate with medical control or the nearest appropriate medical facility for patient handover and transport.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "medical_sprained_ankle",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Low\n• **Category**: Medical\n• **Recommended Units**: Ambulance A\n• **Rationale**: A sprained ankle is a non-life-threatening medical injury requiring assessment and potential transport by ambulance.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Incident Response Playbook: INC-001 (Medical)**\n\n**Dispatched Unit:** Ambulance A\n\n1.  **On-Scene Assessment & Safety:** Upon arrival, ensure scene safety. Immediately conduct a primary assessment (ABCDE) of the patient, followed by a focused physical examination of the reported injury.\n2.  **Injury Stabilization & Pain Management:** Stabilize the injured ankle using appropriate splinting/immobilization techniques. Administer pain relief as indicated by patient assessment and local protocols.\n3.  **Transport Preparation & Destination Coordination:** Prepare the patient for transport. Coordinate with medical control or the nearest appropriate medical facility for patient handover and transport.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Major chemical fire in a commercial warehouse near Parramatta Rd, multiple trapped occupants, explosions heard."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (FIRE)**\n\n**Category:** Fire\n**Description:** Major chemical fire in a commercial warehouse near Parramatta Rd, multiple trapped occupants, explosions heard.\n\n---\n\n1.  **Initial Scene Establishment & Safety**\n    *   **Police (PC1, PC2):** Establish and maintain a secure outer perimeter, divert all traffic from Parramatta Rd, and utilize responder vehicles to shield the incident zone.\n    *   **Fire (FE1, FE2):** Establish a safe staging area, conduct immediate 360-degree size-up, and initiate exposure protection for adjacent structures.\n    *   **Ambulance (AA, AB) & Rescue (RS1):** Stage at a pre-determined safe distance, prepare for Mass Casualty Incident (MCI) triage and specialized extraction operations.\n\n2.  **Active Suppression, Rescue & Medical Stabilization**\n    *   **Fire (FE1, FE2):** Initiate aggressive suppression of the chemical fire, assess for safe ventilation opportunities, and maintain continuous exposure protection.\n    *   **Rescue (RS1):** Conduct rapid structural assessment, deploy specialized extraction tools for trapped occupants, and provide immediate field first aid upon extraction.\n    *   **Ambulance (AA, AB):** Establish a Triage/Treatment Area, conduct primary assessment and life support/stabilization for all rescued patients.\n    *   **Police (PC1, PC2):** Maintain perimeter integrity, manage traffic flow, and begin identifying potential witnesses.\n\n3.  **Patient Transport & Ongoing Incident Management**\n    *   **Ambulance (AA, AB):** Coordinate and execute trauma transport for all stabilized patients to appropriate medical facilities.\n    *   **Fire (FE1, FE2):** Continue suppression, commence overhaul operations, and conduct comprehensive hazardous materials assessment.\n    *   **Police (PC1, PC2):** Maintain scene security, manage ongoing traffic diversions, and initiate witness logging and preliminary evidence securing.\n    *   **Rescue (RS1):** Provide ongoing support for structural integrity and assist fire/medical operations as directed.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "fire_chemical_warehouse",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Critical\n• **Category**: Fire\n• **Recommended Units**: Ambulance A, Ambulance B, Fire Engine 1, Fire Engine 2, Police Cruiser 1, Police Cruiser 2, Rescue Squad 1\n• **Rationale**: A major chemical fire with trapped occupants and explosions requires immediate, comprehensive response from fire, rescue, medical, and police units for suppression, extrication, patient care, and scene control.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**, • **Ambulance B**, • **Fire Engine 1**, • **Fire Engine 2**, • **Police Cruiser 1**, • **Police Cruiser 2**, • **Rescue Squad 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (FIRE)**\n\n**Category:** Fire\n**Description:** Major chemical fire in a commercial warehouse near Parramatta Rd, multiple trapped occupants, explosions heard.\n\n---\n\n1.  **Initial Scene Establishment & Safety**\n    *   **Police (PC1, PC2):** Establish and maintain a secure outer perimeter, divert all traffic from Parramatta Rd, and utilize responder vehicles to shield the incident zone.\n    *   **Fire (FE1, FE2):** Establish a safe staging area, conduct immediate 360-degree size-up, and initiate exposure protection for adjacent structures.\n    *   **Ambulance (AA, AB) & Rescue (RS1):** Stage at a pre-determined safe distance, prepare for Mass Casualty Incident (MCI) triage and specialized extraction operations.\n\n2.  **Active Suppression, Rescue & Medical Stabilization**\n    *   **Fire (FE1, FE2):** Initiate aggressive suppression of the chemical fire, assess for safe ventilation opportunities, and maintain continuous exposure protection.\n    *   **Rescue (RS1):** Conduct rapid structural assessment, deploy specialized extraction tools for trapped occupants, and provide immediate field first aid upon extraction.\n    *   **Ambulance (AA, AB):** Establish a Triage/Treatment Area, conduct primary assessment and life support/stabilization for all rescued patients.\n    *   **Police (PC1, PC2):** Maintain perimeter integrity, manage traffic flow, and begin identifying potential witnesses.\n\n3.  **Patient Transport & Ongoing Incident Management**\n    *   **Ambulance (AA, AB):** Coordinate and execute trauma transport for all stabilized patients to appropriate medical facilities.\n    *   **Fire (FE1, FE2):** Continue suppression, commence overhaul operations, and conduct comprehensive hazardous materials assessment.\n    *   **Police (PC1, PC2):** Maintain scene security, manage ongoing traffic diversions, and initiate witness logging and preliminary evidence securing.\n    *   **Rescue (RS1):** Provide ongoing support for structural integrity and assist fire/medical operations as directed.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Kitchen fire spreading to structural beams in a two-story residence near Camperdown NSW 2050."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (FIRE)**\n\n**Incident Description:** Kitchen fire spreading to structural beams in a two-story residence near Camperdown NSW 2050.\n\n---\n\n1.  **Scene Establishment & Initial Safety:**\n    *   **Police (Cruiser 1, Cruiser 2):** Immediately establish a secure outer perimeter (minimum 50m radius), control all access points, and initiate traffic diversion to ensure responder safety and clear access for emergency vehicles.\n    *   **Fire (Engine 1, Engine 2):** Stage apparatus safely, establish Incident Command (IC), conduct a rapid 360-degree size-up, and deploy initial hose lines for defensive operations or offensive attack as dictated by conditions and life safety priorities.\n    *   **Rescue (Squad 1):** Stage safely outside the immediate hazard zone, prepare for structural assessment and potential entry support.\n    *   **Ambulance (A, B):** Stage in a designated safe zone, prepare for patient reception and treatment.\n\n2.  **Active Suppression, Rescue & Medical Triage:**\n    *   **Fire (Engine 1, Engine 2):** Initiate aggressive interior attack (if safe and tenable) or defensive operations, prioritize life safety, active suppression, and ventilation. Implement exposure protection for adjacent structures.\n    *   **Rescue (Squad 1):** Conduct primary search and rescue operations, assess and stabilize structural elements as required to facilitate safe entry/extraction of occupants.\n    *   **Ambulance (A, B):** Upon patient extraction, immediately initiate primary assessment, life support, and stabilization protocols.\n    *   **Police (Cruiser 1, Cruiser 2):** Maintain perimeter integrity, assist Fire/Rescue with scene control, and manage public safety.\n\n3.  **Incident Resolution & Resource Coordination:**\n    *   **Fire (Engine 1, Engine 2):** Continue suppression, conduct thorough overhaul operations to ensure complete extinguishment, and monitor for re-ignition.\n    *   **Ambulance (A, B):** Coordinate and execute trauma transport for all stabilized patients to appropriate medical facilities, providing ongoing care en route.\n    *   **Police (Cruiser 1, Cruiser 2):** Initiate witness identification and logging, maintain traffic control, and prepare for scene handover to fire investigators.\n    *   **Rescue (Squad 1):** Provide ongoing structural assessment and support, assist with debris/hazard management as directed by Incident Command.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "fire_structural_kitchen",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Critical\n• **Category**: Fire\n• **Recommended Units**: Ambulance A, Ambulance B, Fire Engine 1, Fire Engine 2, Police Cruiser 1, Police Cruiser 2, Rescue Squad 1\n• **Rationale**: A critical structural fire spreading to beams requires immediate and comprehensive response from fire, medical, police, and rescue units due to high risk of collapse, injury, and property damage.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**, • **Ambulance B**, • **Fire Engine 1**, • **Fire Engine 2**, • **Police Cruiser 1**, • **Police Cruiser 2**, • **Rescue Squad 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (FIRE)**\n\n**Incident Description:** Kitchen fire spreading to structural beams in a two-story residence near Camperdown NSW 2050.\n\n---\n\n1.  **Scene Establishment & Initial Safety:**\n    *   **Police (Cruiser 1, Cruiser 2):** Immediately establish a secure outer perimeter (minimum 50m radius), control all access points, and initiate traffic diversion to ensure responder safety and clear access for emergency vehicles.\n    *   **Fire (Engine 1, Engine 2):** Stage apparatus safely, establish Incident Command (IC), conduct a rapid 360-degree size-up, and deploy initial hose lines for defensive operations or offensive attack as dictated by conditions and life safety priorities.\n    *   **Rescue (Squad 1):** Stage safely outside the immediate hazard zone, prepare for structural assessment and potential entry support.\n    *   **Ambulance (A, B):** Stage in a designated safe zone, prepare for patient reception and treatment.\n\n2.  **Active Suppression, Rescue & Medical Triage:**\n    *   **Fire (Engine 1, Engine 2):** Initiate aggressive interior attack (if safe and tenable) or defensive operations, prioritize life safety, active suppression, and ventilation. Implement exposure protection for adjacent structures.\n    *   **Rescue (Squad 1):** Conduct primary search and rescue operations, assess and stabilize structural elements as required to facilitate safe entry/extraction of occupants.\n    *   **Ambulance (A, B):** Upon patient extraction, immediately initiate primary assessment, life support, and stabilization protocols.\n    *   **Police (Cruiser 1, Cruiser 2):** Maintain perimeter integrity, assist Fire/Rescue with scene control, and manage public safety.\n\n3.  **Incident Resolution & Resource Coordination:**\n    *   **Fire (Engine 1, Engine 2):** Continue suppression, conduct thorough overhaul operations to ensure complete extinguishment, and monitor for re-ignition.\n    *   **Ambulance (A, B):** Coordinate and execute trauma transport for all stabilized patients to appropriate medical facilities, providing ongoing care en route.\n    *   **Police (Cruiser 1, Cruiser 2):** Initiate witness identification and logging, maintain traffic control, and prepare for scene handover to fire investigators.\n    *   **Rescue (Squad 1):** Provide ongoing structural assessment and support, assist with debris/hazard management as directed by Incident Command.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Electrical box sparking and emitting thick black smoke in an apartment lobby near Carillon Ave."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\nHere is the Crisis Response Playbook for Incident ID: INC-001:\n\n---\n\n**CRISIS RESPONSE PLAYBOOK: INC-001 - ELECTRICAL FIRE**\n\n**Incident Description:** Electrical box sparking and emitting thick black smoke in an apartment lobby near Carillon Ave.\n\n**Dispatched Units:** Fire Engine 1, Fire Engine 2, Ambulance A, Police Cruiser 1, Rescue Squad 1\n\n---\n\n1.  **Initial Scene Control & Safety Establishment:**\n    *   **Fire Engine 1 (Incident Command) & Fire Engine 2:** Establish a secure hot zone perimeter around the affected building, implement staging protocols for incoming units, and conduct an immediate 360-degree size-up to identify the electrical source, potential for fire extension, and immediate life threats.\n    *   **Police Cruiser 1:** Establish a wider cold zone perimeter, control all access points, and manage civilian traffic and bystanders away from the incident area, ensuring a clear ingress/egress for emergency vehicles.\n    *   **Ambulance A & Rescue Squad 1:** Stage in a designated safe zone, prepare for immediate patient assessment/stabilization and potential search/extraction operations, respectively.\n\n2.  **Active Hazard Mitigation & Life Safety Operations:**\n    *   **Fire Engine 1 & Fire Engine 2:** Prioritize power isolation to the affected electrical box (if safe and feasible), deploy suppression lines for active fire attack and ventilation of smoke-filled areas, and implement exposure protection for adjacent apartment units and floors.\n    *   **Rescue Squad 1:** Initiate primary search and rescue operations for any trapped or unaccounted-for occupants within the affected lobby and immediate vicinity, utilizing specialized tools for forced entry if necessary, and provide field first aid for minor injuries or to assist EMS.\n    *   **Ambulance A:** Initiate primary assessment and life support/stabilization for any identified patients, coordinating immediate trauma transport to the nearest appropriate medical facility as required.\n    *   **Police Cruiser 1:** Maintain perimeter integrity, assist Fire/Rescue with building evacuation efforts, and begin logging initial witness information.\n\n3.  **Scene Stabilization & Transition:**\n    *   **Fire Engine 1 & Fire Engine 2:** Conduct thorough overhaul operations to ensure complete extinguishment, monitor for re-ignition, and secure the electrical hazard to prevent further incidents.\n    *   **Police Cruiser 1:** Log all witnesses and initial observations, maintain scene security for subsequent investigation by fire marshals or utility companies, and coordinate with building management for resident accountability and building access.\n    *   **Ambulance A:** Complete patient transport and remain on standby at the scene for any secondary medical needs or responder injuries.\n    *   **Rescue Squad 1:** Assist Fire with structural assessment of the affected lobby and securing the area, ensuring no further immediate hazards to occupants or responders.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "fire_electrical_lobby",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: High\n• **Category**: Fire\n• **Recommended Units**: Fire Engine 1, Fire Engine 2, Ambulance A, Police Cruiser 1, Rescue Squad 1\n• **Rationale**: An active electrical fire with thick smoke in an apartment building requires immediate fire suppression, medical standby for potential smoke inhalation, scene security, and specialized rescue capabilities.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Fire Engine 1**, • **Fire Engine 2**, • **Ambulance A**, • **Police Cruiser 1**, • **Rescue Squad 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\nHere is the Crisis Response Playbook for Incident ID: INC-001:\n\n---\n\n**CRISIS RESPONSE PLAYBOOK: INC-001 - ELECTRICAL FIRE**\n\n**Incident Description:** Electrical box sparking and emitting thick black smoke in an apartment lobby near Carillon Ave.\n\n**Dispatched Units:** Fire Engine 1, Fire Engine 2, Ambulance A, Police Cruiser 1, Rescue Squad 1\n\n---\n\n1.  **Initial Scene Control & Safety Establishment:**\n    *   **Fire Engine 1 (Incident Command) & Fire Engine 2:** Establish a secure hot zone perimeter around the affected building, implement staging protocols for incoming units, and conduct an immediate 360-degree size-up to identify the electrical source, potential for fire extension, and immediate life threats.\n    *   **Police Cruiser 1:** Establish a wider cold zone perimeter, control all access points, and manage civilian traffic and bystanders away from the incident area, ensuring a clear ingress/egress for emergency vehicles.\n    *   **Ambulance A & Rescue Squad 1:** Stage in a designated safe zone, prepare for immediate patient assessment/stabilization and potential search/extraction operations, respectively.\n\n2.  **Active Hazard Mitigation & Life Safety Operations:**\n    *   **Fire Engine 1 & Fire Engine 2:** Prioritize power isolation to the affected electrical box (if safe and feasible), deploy suppression lines for active fire attack and ventilation of smoke-filled areas, and implement exposure protection for adjacent apartment units and floors.\n    *   **Rescue Squad 1:** Initiate primary search and rescue operations for any trapped or unaccounted-for occupants within the affected lobby and immediate vicinity, utilizing specialized tools for forced entry if necessary, and provide field first aid for minor injuries or to assist EMS.\n    *   **Ambulance A:** Initiate primary assessment and life support/stabilization for any identified patients, coordinating immediate trauma transport to the nearest appropriate medical facility as required.\n    *   **Police Cruiser 1:** Maintain perimeter integrity, assist Fire/Rescue with building evacuation efforts, and begin logging initial witness information.\n\n3.  **Scene Stabilization & Transition:**\n    *   **Fire Engine 1 & Fire Engine 2:** Conduct thorough overhaul operations to ensure complete extinguishment, monitor for re-ignition, and secure the electrical hazard to prevent further incidents.\n    *   **Police Cruiser 1:** Log all witnesses and initial observations, maintain scene security for subsequent investigation by fire marshals or utility companies, and coordinate with building management for resident accountability and building access.\n    *   **Ambulance A:** Complete patient transport and remain on standby at the scene for any secondary medical needs or responder injuries.\n    *   **Rescue Squad 1:** Assist Fire with structural assessment of the affected lobby and securing the area, ensuring no further immediate hazards to occupants or responders.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Small public trash bin fire in a park, smoke visible but currently contained near Camperdown."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Crisis Response Playbook: Incident INC-001 (Fire)**\n\n**Incident Description:** Small public trash bin fire in a park, smoke visible but currently contained near Camperdown.\n**Dispatched Unit:** Fire Engine 1\n\n1.  **Staging & Perimeter Control:** Upon arrival, Fire Engine 1 shall establish a safe staging area and conduct an immediate 360-degree size-up to confirm incident scope, identify immediate hazards, and establish a hot zone perimeter to ensure public safety and operational space.\n2.  **Active Suppression:** Deploy appropriate extinguishing agent (e.g., booster line) to actively suppress the trash bin fire, ensuring complete extinguishment and checking for hidden embers within the bin contents.\n3.  **Exposure Protection & Scene Securing:** Assess surrounding area for any heat transfer or potential secondary ignitions, cool any affected exposures, and confirm the scene is safe and secure before preparing for demobilization.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "fire_bin_park",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Low\n• **Category**: Fire\n• **Recommended Units**: Fire Engine 1\n• **Rationale**: A single Fire Engine is sufficient to extinguish a small, contained trash bin fire and ensure public safety.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Fire Engine 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Crisis Response Playbook: Incident INC-001 (Fire)**\n\n**Incident Description:** Small public trash bin fire in a park, smoke visible but currently contained near Camperdown.\n**Dispatched Unit:** Fire Engine 1\n\n1.  **Staging & Perimeter Control:** Upon arrival, Fire Engine 1 shall establish a safe staging area and conduct an immediate 360-degree size-up to confirm incident scope, identify immediate hazards, and establish a hot zone perimeter to ensure public safety and operational space.\n2.  **Active Suppression:** Deploy appropriate extinguishing agent (e.g., booster line) to actively suppress the trash bin fire, ensuring complete extinguishment and checking for hidden embers within the bin contents.\n3.  **Exposure Protection & Scene Securing:** Assess surrounding area for any heat transfer or potential secondary ignitions, cool any affected exposures, and confirm the scene is safe and secure before preparing for demobilization.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Multi-vehicle collision on Parramatta Rd with vehicle rollover, multiple passengers trapped inside."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INC-001: Rescue Operations Playbook - Multi-Vehicle Collision with Trapped Occupants**\n\n1.  **Scene Secure & Initial Hazard Control (All Units)**\n    *   **Police (Cruiser 1, Cruiser 2)**: Immediately establish a secure perimeter, utilize responder vehicles to shield the crash zone, and initiate traffic diversion on Parramatta Rd to ensure responder and public safety. Begin initial scene assessment for threats and potential witnesses.\n    *   **Fire (Engine 1, Engine 2)**: Stage safely upwind/uphill, establish an outer safety perimeter, conduct a rapid hazard assessment for fuel leaks or fire risk, and deploy charged hose lines for exposure protection and potential active suppression.\n    *   **Ambulance (A, B)**: Stage in a safe zone, prepare medical equipment for immediate deployment, and await scene security clearance from Fire/Police.\n    *   **Rescue (Squad 1)**: Stage in a safe zone, prepare stabilization equipment and specialized extraction tools, and await scene security clearance.\n\n2.  **Vehicle Stabilization, Access & Field First Aid (Rescue, Fire, Medical)**\n    *   **Rescue (Squad 1)**: Upon Fire/Police clearance, immediately stabilize all involved vehicles, particularly the rollover, to prevent further movement. Simultaneously, begin planning and executing initial access points to trapped occupants.\n    *   **Fire (Engine 1, Engine 2)**: Maintain hazard control, provide scene lighting, and assist Rescue Squad 1 with access by removing non-structural components or providing additional stabilization support.\n    *   **Ambulance (A, B)**: As soon as safe access is established by Rescue/Fire, initiate primary patient assessment (C-ABC) for all accessible occupants, provide immediate field first aid, and begin life support/stabilization within the vehicle.\n    *   **Police (Cruiser 1, Cruiser 2)**: Maintain traffic control, expand perimeter as necessary, and begin logging initial scene details and identifying potential witnesses.\n\n3.  **Specialized Extrication, Advanced Life Support & Transport Coordination (Rescue, Medical, Fire)**\n    *   **Rescue (Squad 1)**: Deploy specialized extraction tools to perform controlled extrication of all trapped occupants, prioritizing based on medical assessment. Coordinate closely with Medical units for patient handling during and immediately post-extrication.\n    *   **Ambulance (A, B)**: Immediately upon extrication, conduct comprehensive primary and secondary assessments, provide advanced life support and stabilization, and coordinate trauma transport with receiving hospitals, ensuring appropriate patient packaging and handover.\n    *   **Fire (Engine 1, Engine 2)**: Maintain fire suppression readiness, assist with debris/hazard management (e.g., fuel spill containment), and provide support for patient movement and scene demobilization.\n    *   **Police (Cruiser 1, Cruiser 2)**: Ensure continued traffic management, secure the scene for subsequent investigation, document evidence, and continue witness interviews.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "traffic_multi_rollover",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Critical\n• **Category**: Rescue\n• **Recommended Units**: Ambulance A, Ambulance B, Fire Engine 1, Fire Engine 2, Police Cruiser 1, Police Cruiser 2, Rescue Squad 1\n• **Rationale**: A multi-vehicle collision with rollover and multiple trapped passengers necessitates immediate extrication, extensive medical support, and comprehensive scene control.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**, • **Ambulance B**, • **Fire Engine 1**, • **Fire Engine 2**, • **Police Cruiser 1**, • **Police Cruiser 2**, • **Rescue Squad 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INC-001: Rescue Operations Playbook - Multi-Vehicle Collision with Trapped Occupants**\n\n1.  **Scene Secure & Initial Hazard Control (All Units)**\n    *   **Police (Cruiser 1, Cruiser 2)**: Immediately establish a secure perimeter, utilize responder vehicles to shield the crash zone, and initiate traffic diversion on Parramatta Rd to ensure responder and public safety. Begin initial scene assessment for threats and potential witnesses.\n    *   **Fire (Engine 1, Engine 2)**: Stage safely upwind/uphill, establish an outer safety perimeter, conduct a rapid hazard assessment for fuel leaks or fire risk, and deploy charged hose lines for exposure protection and potential active suppression.\n    *   **Ambulance (A, B)**: Stage in a safe zone, prepare medical equipment for immediate deployment, and await scene security clearance from Fire/Police.\n    *   **Rescue (Squad 1)**: Stage in a safe zone, prepare stabilization equipment and specialized extraction tools, and await scene security clearance.\n\n2.  **Vehicle Stabilization, Access & Field First Aid (Rescue, Fire, Medical)**\n    *   **Rescue (Squad 1)**: Upon Fire/Police clearance, immediately stabilize all involved vehicles, particularly the rollover, to prevent further movement. Simultaneously, begin planning and executing initial access points to trapped occupants.\n    *   **Fire (Engine 1, Engine 2)**: Maintain hazard control, provide scene lighting, and assist Rescue Squad 1 with access by removing non-structural components or providing additional stabilization support.\n    *   **Ambulance (A, B)**: As soon as safe access is established by Rescue/Fire, initiate primary patient assessment (C-ABC) for all accessible occupants, provide immediate field first aid, and begin life support/stabilization within the vehicle.\n    *   **Police (Cruiser 1, Cruiser 2)**: Maintain traffic control, expand perimeter as necessary, and begin logging initial scene details and identifying potential witnesses.\n\n3.  **Specialized Extrication, Advanced Life Support & Transport Coordination (Rescue, Medical, Fire)**\n    *   **Rescue (Squad 1)**: Deploy specialized extraction tools to perform controlled extrication of all trapped occupants, prioritizing based on medical assessment. Coordinate closely with Medical units for patient handling during and immediately post-extrication.\n    *   **Ambulance (A, B)**: Immediately upon extrication, conduct comprehensive primary and secondary assessments, provide advanced life support and stabilization, and coordinate trauma transport with receiving hospitals, ensuring appropriate patient packaging and handover.\n    *   **Fire (Engine 1, Engine 2)**: Maintain fire suppression readiness, assist with debris/hazard management (e.g., fuel spill containment), and provide support for patient movement and scene demobilization.\n    *   **Police (Cruiser 1, Cruiser 2)**: Ensure continued traffic management, secure the scene for subsequent investigation, document evidence, and continue witness interviews.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Car hit a pedestrian on Missenden Rd, patient is unresponsive on the road, traffic is blocked."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INC-001 Crisis Response Playbook - Medical Category**\n\n**Incident:** Car hit a pedestrian on Missenden Rd, patient is unresponsive on the road, traffic is blocked.\n**Dispatched Units:** Ambulance A, Ambulance B, Police Cruiser 1, Rescue Squad 1\n\n1.  **Scene Safety & Initial Patient Contact:**\n    *   **Police Cruiser 1:** Immediately establish a secure perimeter, shield the crash zone with the vehicle, and initiate traffic diversion on Missenden Rd.\n    *   **Ambulance A:** Conduct a rapid primary assessment (ABCDE) of the unresponsive patient and initiate immediate basic life support measures.\n    *   **Rescue Squad 1:** Assess the scene for immediate hazards (e.g., vehicle stability, fuel leaks) and prepare for patient access or stabilization if required, assisting Police with scene safety as needed.\n\n2.  **Advanced Medical Intervention & Scene Management:**\n    *   **Ambulance A & B:** Provide advanced life support, stabilize the patient for rapid trauma transport, and coordinate with Police for clear egress.\n    *   **Police Cruiser 1:** Maintain perimeter integrity, manage ongoing traffic diversion, and begin identifying witnesses and preserving potential evidence.\n    *   **Rescue Squad 1:** Ensure vehicle stability, mitigate any identified hazards (e.g., battery disconnect, fluid containment), and assist medical personnel with patient packaging and extrication if obstacles are present.\n\n3.  **Patient Transport & Scene Handover:**\n    *   **Ambulance A & B:** Transport the patient to the nearest appropriate trauma center, providing continuous medical care en route.\n    *   **Police Cruiser 1:** Maintain scene security, continue evidence collection, and coordinate with Rescue Squad 1 for final hazard mitigation and scene clearance.\n    *   **Rescue Squad 1:** Complete all hazard mitigation, assist Police with scene clearance, and prepare for stand-down or next assignment.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "traffic_pedestrian_hit",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Critical\n• **Category**: Medical\n• **Recommended Units**: Ambulance A, Ambulance B, Police Cruiser 1, Rescue Squad 1\n• **Rationale**: Multiple units are dispatched to address the critical medical emergency of an unresponsive pedestrian, manage traffic, and secure the accident scene.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**, • **Ambulance B**, • **Police Cruiser 1**, • **Rescue Squad 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INC-001 Crisis Response Playbook - Medical Category**\n\n**Incident:** Car hit a pedestrian on Missenden Rd, patient is unresponsive on the road, traffic is blocked.\n**Dispatched Units:** Ambulance A, Ambulance B, Police Cruiser 1, Rescue Squad 1\n\n1.  **Scene Safety & Initial Patient Contact:**\n    *   **Police Cruiser 1:** Immediately establish a secure perimeter, shield the crash zone with the vehicle, and initiate traffic diversion on Missenden Rd.\n    *   **Ambulance A:** Conduct a rapid primary assessment (ABCDE) of the unresponsive patient and initiate immediate basic life support measures.\n    *   **Rescue Squad 1:** Assess the scene for immediate hazards (e.g., vehicle stability, fuel leaks) and prepare for patient access or stabilization if required, assisting Police with scene safety as needed.\n\n2.  **Advanced Medical Intervention & Scene Management:**\n    *   **Ambulance A & B:** Provide advanced life support, stabilize the patient for rapid trauma transport, and coordinate with Police for clear egress.\n    *   **Police Cruiser 1:** Maintain perimeter integrity, manage ongoing traffic diversion, and begin identifying witnesses and preserving potential evidence.\n    *   **Rescue Squad 1:** Ensure vehicle stability, mitigate any identified hazards (e.g., battery disconnect, fluid containment), and assist medical personnel with patient packaging and extrication if obstacles are present.\n\n3.  **Patient Transport & Scene Handover:**\n    *   **Ambulance A & B:** Transport the patient to the nearest appropriate trauma center, providing continuous medical care en route.\n    *   **Police Cruiser 1:** Maintain scene security, continue evidence collection, and coordinate with Rescue Squad 1 for final hazard mitigation and scene clearance.\n    *   **Rescue Squad 1:** Complete all hazard mitigation, assist Police with scene clearance, and prepare for stand-down or next assignment.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Two-car rear-end collision blocking the left lane, minor injuries reported near King St."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (Traffic)**\n\n---\n\n**Directive 1: IMMEDIATE SCENE SAFETY & TRAFFIC MANAGEMENT**\n\n*   **Police (Cruiser 1 & 2):** Upon arrival, immediately establish a safe perimeter and utilize responder vehicles to shield the crash zone. Prioritize traffic diversion around the incident to prevent secondary collisions and ensure responder safety. Begin initial scene containment.\n*   **Fire (Engine 1):** Stage safely upstream from the incident. Deploy personnel to assist Police with perimeter control and traffic management, ensuring a safe working area for all units. Conduct an initial hazard assessment for fuel leaks or other immediate dangers.\n\n**Directive 2: PATIENT ASSESSMENT & HAZARD MITIGATION**\n\n*   **Ambulance (A & B):** Access patients under Police and Fire scene control. Conduct rapid primary assessments, initiate life support/stabilization for all reported minor injuries, and prepare for potential trauma transport.\n*   **Fire (Engine 1):** Actively manage any identified hazards, including debris and fuel leaks, using appropriate suppression and containment techniques. Ensure exposure protection for all personnel and the public.\n\n**Directive 3: TRANSPORT COORDINATION & SCENE CLEARANCE**\n\n*   **Ambulance (A & B):** Coordinate patient transport to appropriate medical facilities based on injury severity and hospital capabilities. Provide detailed patient reports to receiving facilities.\n*   **Police (Cruiser 1 & 2):** Maintain traffic diversion and scene security. Begin witness interviews and evidence logging for incident investigation. Coordinate with Fire for vehicle removal and full lane clearance.\n*   **Fire (Engine 1):** Assist with final scene clearance, including debris removal and ensuring the roadway is safe for reopening once Police investigation is complete.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "traffic_rear_end",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Medium\n• **Category**: Traffic\n• **Recommended Units**: Ambulance A, Ambulance B, Fire Engine 1, Police Cruiser 1, Police Cruiser 2\n• **Rationale**: A two-car collision with minor injuries and a blocked lane requires medical attention for potential multiple patients, scene safety, and extensive traffic control.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**, • **Ambulance B**, • **Fire Engine 1**, • **Police Cruiser 1**, • **Police Cruiser 2**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (Traffic)**\n\n---\n\n**Directive 1: IMMEDIATE SCENE SAFETY & TRAFFIC MANAGEMENT**\n\n*   **Police (Cruiser 1 & 2):** Upon arrival, immediately establish a safe perimeter and utilize responder vehicles to shield the crash zone. Prioritize traffic diversion around the incident to prevent secondary collisions and ensure responder safety. Begin initial scene containment.\n*   **Fire (Engine 1):** Stage safely upstream from the incident. Deploy personnel to assist Police with perimeter control and traffic management, ensuring a safe working area for all units. Conduct an initial hazard assessment for fuel leaks or other immediate dangers.\n\n**Directive 2: PATIENT ASSESSMENT & HAZARD MITIGATION**\n\n*   **Ambulance (A & B):** Access patients under Police and Fire scene control. Conduct rapid primary assessments, initiate life support/stabilization for all reported minor injuries, and prepare for potential trauma transport.\n*   **Fire (Engine 1):** Actively manage any identified hazards, including debris and fuel leaks, using appropriate suppression and containment techniques. Ensure exposure protection for all personnel and the public.\n\n**Directive 3: TRANSPORT COORDINATION & SCENE CLEARANCE**\n\n*   **Ambulance (A & B):** Coordinate patient transport to appropriate medical facilities based on injury severity and hospital capabilities. Provide detailed patient reports to receiving facilities.\n*   **Police (Cruiser 1 & 2):** Maintain traffic diversion and scene security. Begin witness interviews and evidence logging for incident investigation. Coordinate with Fire for vehicle removal and full lane clearance.\n*   **Fire (Engine 1):** Assist with final scene clearance, including debris removal and ensuring the roadway is safe for reopening once Police investigation is complete.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Fender bender with no injuries, vehicles moved to shoulder near Camperdown NSW 2050."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (Traffic)**\n\n1.  **Scene Shielding & Safety Establishment:** Upon arrival, position Police Cruiser 1 to effectively shield the incident vehicles and personnel from active traffic lanes, immediately establishing a safe working zone.\n2.  **Hazard Assessment & Mitigation:** Conduct an immediate assessment for fuel leaks, debris, or other hazards. Mitigate minor hazards (e.g., small debris removal) and confirm no further immediate threats to public safety or the environment.\n3.  **Documentation & Traffic Flow Management:** Secure driver and witness statements, log all pertinent incident details, and ensure unimpeded traffic flow past the shoulder incident location, providing guidance as necessary.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "traffic_fender_bender",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Low\n• **Category**: Traffic\n• **Recommended Units**: Police Cruiser 1\n• **Rationale**: A minor fender bender with no injuries requires police for incident documentation and potential traffic management.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Police Cruiser 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (Traffic)**\n\n1.  **Scene Shielding & Safety Establishment:** Upon arrival, position Police Cruiser 1 to effectively shield the incident vehicles and personnel from active traffic lanes, immediately establishing a safe working zone.\n2.  **Hazard Assessment & Mitigation:** Conduct an immediate assessment for fuel leaks, debris, or other hazards. Mitigate minor hazards (e.g., small debris removal) and confirm no further immediate threats to public safety or the environment.\n3.  **Documentation & Traffic Flow Management:** Secure driver and witness statements, log all pertinent incident details, and ensure unimpeded traffic flow past the shoulder incident location, providing guidance as necessary.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Armed robbery in progress at a local bank with hostages, suspect armed with a handgun near Parramatta Rd."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 - ARMED ROBBERY WITH HOSTAGES**\n\n1.  **POLICE CRUISER 1 & 2:** Immediately establish a secure inner and outer perimeter around the bank, containing the threat and preventing suspect egress or public entry. Provide continuous, real-time intelligence updates to command. **AMBULANCE A & B:** Stage at a safe, pre-determined location outside the hot zone, awaiting police clearance for entry, and prepare all necessary medical equipment for mass casualty assessment.\n2.  **POLICE CRUISER 1 & 2:** Initiate threat de-escalation protocols with the suspect. If de-escalation is not feasible or fails, execute tactical neutralization of the threat, prioritizing the safety and rescue of all hostages. **AMBULANCE A & B:** Maintain immediate readiness for rapid deployment upon police declaration of scene security, preparing for primary patient assessment and life support.\n3.  **POLICE CRUISER 1 & 2:** Upon threat neutralization and scene security, maintain perimeter integrity, commence witness identification and logging, and secure the scene for evidence collection. **AMBULANCE A & B:** Upon police clearance, enter the scene, conduct primary patient assessments, provide immediate life support and stabilization to all injured, and coordinate efficient trauma transport to appropriate medical facilities.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "police_bank_robbery",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Critical\n• **Category**: Police\n• **Recommended Units**: Police Cruiser 1, Police Cruiser 2, Ambulance A, Ambulance B\n• **Rationale**: An armed robbery with hostages and an armed suspect presents an immediate, critical threat to life requiring all available police units and medical staging for potential casualties.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Police Cruiser 1**, • **Police Cruiser 2**, • **Ambulance A**, • **Ambulance B**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 - ARMED ROBBERY WITH HOSTAGES**\n\n1.  **POLICE CRUISER 1 & 2:** Immediately establish a secure inner and outer perimeter around the bank, containing the threat and preventing suspect egress or public entry. Provide continuous, real-time intelligence updates to command. **AMBULANCE A & B:** Stage at a safe, pre-determined location outside the hot zone, awaiting police clearance for entry, and prepare all necessary medical equipment for mass casualty assessment.\n2.  **POLICE CRUISER 1 & 2:** Initiate threat de-escalation protocols with the suspect. If de-escalation is not feasible or fails, execute tactical neutralization of the threat, prioritizing the safety and rescue of all hostages. **AMBULANCE A & B:** Maintain immediate readiness for rapid deployment upon police declaration of scene security, preparing for primary patient assessment and life support.\n3.  **POLICE CRUISER 1 & 2:** Upon threat neutralization and scene security, maintain perimeter integrity, commence witness identification and logging, and secure the scene for evidence collection. **AMBULANCE A & B:** Upon police clearance, enter the scene, conduct primary patient assessments, provide immediate life support and stabilization to all injured, and coordinate efficient trauma transport to appropriate medical facilities.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Domestic dispute with verbal aggression and threats of violence, neighbors report loud screaming."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Incident Response Playbook: INC-001 (Police Category)**\n\n1.  **Perimeter Containment & Officer Safety:** Police Cruiser 1 and Police Cruiser 2 will establish a secure outer perimeter, coordinating approach to ensure officer safety and contain the immediate incident area. Maintain visual on the residence and potential egress points.\n2.  **Threat De-escalation & Separation:** Police Cruiser 1 will initiate verbal de-escalation protocols, establishing contact with involved parties from a safe distance. Police Cruiser 2 will provide cover, monitor for additional threats, and assist in safely separating individuals.\n3.  **Witness & Evidence Logging:** Upon de-escalation and securing of all parties, Police Cruiser 1 will commence detailed witness interviews and incident logging. Police Cruiser 2 will assist in identifying, documenting, and securing any relevant evidence at the scene.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "police_domestic_dispute",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: High\n• **Category**: Police\n• **Recommended Units**: Police Cruiser 1, Police Cruiser 2\n• **Rationale**: Police units are required to respond to threats of violence in a domestic dispute and ensure the safety of all parties involved.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Police Cruiser 1**, • **Police Cruiser 2**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Incident Response Playbook: INC-001 (Police Category)**\n\n1.  **Perimeter Containment & Officer Safety:** Police Cruiser 1 and Police Cruiser 2 will establish a secure outer perimeter, coordinating approach to ensure officer safety and contain the immediate incident area. Maintain visual on the residence and potential egress points.\n2.  **Threat De-escalation & Separation:** Police Cruiser 1 will initiate verbal de-escalation protocols, establishing contact with involved parties from a safe distance. Police Cruiser 2 will provide cover, monitor for additional threats, and assist in safely separating individuals.\n3.  **Witness & Evidence Logging:** Upon de-escalation and securing of all parties, Police Cruiser 1 will commence detailed witness interviews and incident logging. Police Cruiser 2 will assist in identifying, documenting, and securing any relevant evidence at the scene.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Vandalism and trespassing in progress at a construction site near University of Sydney, two suspects visible."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (Police Category)**\n\n**Incident Description:** Vandalism and trespassing in progress at a construction site near University of Sydney, two suspects visible.\n**Dispatched Units:** Police Cruiser 1, Police Cruiser 2\n\n1.  **Perimeter Containment & Scene Security:**\n    *   **Police Cruiser 1:** Establish primary containment at the main entrance/exit of the construction site. Maintain visual surveillance and report suspect movements.\n    *   **Police Cruiser 2:** Establish secondary containment, covering potential escape routes or other access points. Ensure no unauthorized entry/exit.\n    *   **Both Units:** Prioritize officer safety. Coordinate approach and maintain tactical advantage.\n\n2.  **Threat De-escalation & Neutralization:**\n    *   **Police Cruiser 1 (Lead):** Initiate tactical approach. Issue clear, authoritative verbal commands to suspects for immediate compliance.\n    *   **Police Cruiser 2 (Support):** Provide cover and maintain situational awareness. Be prepared to assist with apprehension.\n    *   **Both Units:** Employ de-escalation techniques where feasible. If non-compliant, proceed with apprehension using appropriate force continuum. Secure suspects immediately upon compliance or apprehension.\n\n3.  **Witness & Evidence Logging:**\n    *   **Police Cruiser 1:** Secure apprehended suspects. Conduct initial identification and preliminary questioning.\n    *   **Police Cruiser 2:** Conduct preliminary scene assessment for evidence preservation. Identify and secure any potential witnesses.\n    *   **Both Units:** Log all actions, observations, and evidence. Coordinate with dispatch for additional resources (e.g., forensic services, K9) as required.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "police_trespassing",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Medium\n• **Category**: Police\n• **Recommended Units**: Police Cruiser 1, Police Cruiser 2\n• **Rationale**: Police units are required to respond to an active crime of vandalism and trespassing with visible suspects.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Police Cruiser 1**, • **Police Cruiser 2**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (Police Category)**\n\n**Incident Description:** Vandalism and trespassing in progress at a construction site near University of Sydney, two suspects visible.\n**Dispatched Units:** Police Cruiser 1, Police Cruiser 2\n\n1.  **Perimeter Containment & Scene Security:**\n    *   **Police Cruiser 1:** Establish primary containment at the main entrance/exit of the construction site. Maintain visual surveillance and report suspect movements.\n    *   **Police Cruiser 2:** Establish secondary containment, covering potential escape routes or other access points. Ensure no unauthorized entry/exit.\n    *   **Both Units:** Prioritize officer safety. Coordinate approach and maintain tactical advantage.\n\n2.  **Threat De-escalation & Neutralization:**\n    *   **Police Cruiser 1 (Lead):** Initiate tactical approach. Issue clear, authoritative verbal commands to suspects for immediate compliance.\n    *   **Police Cruiser 2 (Support):** Provide cover and maintain situational awareness. Be prepared to assist with apprehension.\n    *   **Both Units:** Employ de-escalation techniques where feasible. If non-compliant, proceed with apprehension using appropriate force continuum. Secure suspects immediately upon compliance or apprehension.\n\n3.  **Witness & Evidence Logging:**\n    *   **Police Cruiser 1:** Secure apprehended suspects. Conduct initial identification and preliminary questioning.\n    *   **Police Cruiser 2:** Conduct preliminary scene assessment for evidence preservation. Identify and secure any potential witnesses.\n    *   **Both Units:** Log all actions, observations, and evidence. Coordinate with dispatch for additional resources (e.g., forensic services, K9) as required.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Noise complaint regarding a loud college house party with music vibrating walls near Camperdown NSW 2050."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Incident ID: INC-001**\n**Category: Police**\n**Description: Noise complaint regarding a loud college house party with music vibrating walls near Camperdown NSW 2050.**\n**Dispatched Units: Police Cruiser 1, Police Cruiser 2**\n\n---\n\n### Crisis Response Playbook: Police Category\n\n1.  **Establish Scene Control & Initial Assessment:** Upon arrival, Police Cruiser 1 and Police Cruiser 2 will establish a visible presence, assess the immediate environment for public safety concerns, and confirm the source and severity of the noise disturbance. Police Cruiser 1 will initiate primary contact with occupants/organizers to secure cooperation.\n2.  **De-escalate & Enforce Compliance:** Units will jointly engage with responsible parties, clearly communicate noise abatement requirements, and issue official warnings or dispersal orders as necessary. Non-compliance will result in immediate enforcement actions (e.g., fines, arrests).\n3.  **Document & Log Incident Details:** Units will meticulously log all observations (noise level, crowd size, behavior), interactions, warnings issued, and enforcement actions taken. Identify and record details of primary responsible parties and any complainants for follow-up.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "police_noise_complaint",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Low\n• **Category**: Police\n• **Recommended Units**: Police Cruiser 1, Police Cruiser 2\n• **Rationale**: Police units are required to address the public disturbance and noise complaint from the loud college house party.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Police Cruiser 1**, • **Police Cruiser 2**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Incident ID: INC-001**\n**Category: Police**\n**Description: Noise complaint regarding a loud college house party with music vibrating walls near Camperdown NSW 2050.**\n**Dispatched Units: Police Cruiser 1, Police Cruiser 2**\n\n---\n\n### Crisis Response Playbook: Police Category\n\n1.  **Establish Scene Control & Initial Assessment:** Upon arrival, Police Cruiser 1 and Police Cruiser 2 will establish a visible presence, assess the immediate environment for public safety concerns, and confirm the source and severity of the noise disturbance. Police Cruiser 1 will initiate primary contact with occupants/organizers to secure cooperation.\n2.  **De-escalate & Enforce Compliance:** Units will jointly engage with responsible parties, clearly communicate noise abatement requirements, and issue official warnings or dispersal orders as necessary. Non-compliance will result in immediate enforcement actions (e.g., fines, arrests).\n3.  **Document & Log Incident Details:** Units will meticulously log all observations (noise level, crowd size, behavior), interactions, warnings issued, and enforcement actions taken. Identify and record details of primary responsible parties and any complainants for follow-up.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Trench collapse at a construction site, worker buried up to waist under unstable soil near Camperdown."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (RESCUE - TRENCH COLLAPSE)**\n\n1.  **Immediate Scene Safety & Control:**\n    *   **Police (Cruiser 1, 2):** Establish a secure outer perimeter, implement immediate traffic diversion, and control all access points to the incident zone to ensure responder safety and prevent further collapse.\n    *   **Fire (Engine 1, 2):** Establish a safe staging area, conduct a rapid hazard assessment (e.g., utilities, secondary collapse risk), and define hot, warm, and cold zones.\n    *   **Ambulance (A, B):** Stage at a safe distance, prepare all medical equipment for immediate deployment upon scene stabilization and patient access confirmation.\n\n2.  **Trench Stabilization & Initial Patient Access/Care:**\n    *   **Rescue (Squad 1) & Fire (Engine 1, 2):** Prioritize immediate trench shoring and stabilization operations to prevent further collapse. Simultaneously, establish safe access to the buried worker using specialized tools and techniques.\n    *   **Ambulance (A, B):** Once safe access is confirmed by Rescue/Fire, deploy medical personnel to the victim for immediate primary assessment, field first aid, and life support/stabilization *in situ*.\n    *   **Police (Cruiser 1, 2):** Maintain perimeter integrity, manage crowd control, and ensure only authorized personnel enter the warm/hot zones.\n\n3.  **Extraction, Advanced Medical Care & Transport:**\n    *   **Rescue (Squad 1) & Fire (Engine 1, 2):** Execute the safe and controlled extraction of the worker, continuously monitoring trench stability and ensuring rescuer safety.\n    *   **Ambulance (A, B):** Upon successful extraction, transfer the patient to the ambulance, continue advanced life support, and coordinate immediate trauma transport to the designated medical facility.\n    *   **Police (Cruiser 1, 2):** Maintain scene security until all emergency personnel and equipment are clear, and assist with any necessary post-incident investigation or witness logging.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "rescue_trench_collapse",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Critical\n• **Category**: Rescue\n• **Recommended Units**: Ambulance A, Ambulance B, Fire Engine 1, Fire Engine 2, Police Cruiser 1, Police Cruiser 2, Rescue Squad 1\n• **Rationale**: A worker buried up to the waist in an unstable trench is a critical life-threatening situation requiring immediate specialized rescue, comprehensive medical support, and extensive scene control.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**, • **Ambulance B**, • **Fire Engine 1**, • **Fire Engine 2**, • **Police Cruiser 1**, • **Police Cruiser 2**, • **Rescue Squad 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (RESCUE - TRENCH COLLAPSE)**\n\n1.  **Immediate Scene Safety & Control:**\n    *   **Police (Cruiser 1, 2):** Establish a secure outer perimeter, implement immediate traffic diversion, and control all access points to the incident zone to ensure responder safety and prevent further collapse.\n    *   **Fire (Engine 1, 2):** Establish a safe staging area, conduct a rapid hazard assessment (e.g., utilities, secondary collapse risk), and define hot, warm, and cold zones.\n    *   **Ambulance (A, B):** Stage at a safe distance, prepare all medical equipment for immediate deployment upon scene stabilization and patient access confirmation.\n\n2.  **Trench Stabilization & Initial Patient Access/Care:**\n    *   **Rescue (Squad 1) & Fire (Engine 1, 2):** Prioritize immediate trench shoring and stabilization operations to prevent further collapse. Simultaneously, establish safe access to the buried worker using specialized tools and techniques.\n    *   **Ambulance (A, B):** Once safe access is confirmed by Rescue/Fire, deploy medical personnel to the victim for immediate primary assessment, field first aid, and life support/stabilization *in situ*.\n    *   **Police (Cruiser 1, 2):** Maintain perimeter integrity, manage crowd control, and ensure only authorized personnel enter the warm/hot zones.\n\n3.  **Extraction, Advanced Medical Care & Transport:**\n    *   **Rescue (Squad 1) & Fire (Engine 1, 2):** Execute the safe and controlled extraction of the worker, continuously monitoring trench stability and ensuring rescuer safety.\n    *   **Ambulance (A, B):** Upon successful extraction, transfer the patient to the ambulance, continue advanced life support, and coordinate immediate trauma transport to the designated medical facility.\n    *   **Police (Cruiser 1, 2):** Maintain scene security until all emergency personnel and equipment are clear, and assist with any necessary post-incident investigation or witness logging.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Elevator malfunction with 5 people trapped inside a high-rise office building, panic reported."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT ID: INC-001 - CATEGORY: RESCUE - ELEVATOR MALFUNCTION**\n\n---\n\n### Crisis Response Playbook: Elevator Rescue Operations\n\n**Objective:** Safely extract 5 individuals trapped in a high-rise office building elevator, manage panic, and provide immediate medical care.\n\n---\n\n1.  **Scene Control & Initial Assessment:**\n    *   **Police Cruiser 1**: Establish and maintain a secure perimeter around the incident area, manage building access, and initiate de-escalation protocols for any panicked individuals.\n    *   **Fire Engine 1**: Establish Incident Command, secure elevator power from the control room, and conduct an immediate assessment of the elevator's location and status.\n    *   **Rescue Squad 1**: Stage specialized elevator extraction equipment and prepare for immediate deployment.\n    *   **Ambulance A**: Stage in a safe, accessible location, preparing medical equipment for patient assessment and stabilization.\n\n2.  **Access, Stabilization & Initial Patient Contact:**\n    *   **Rescue Squad 1**: Coordinate with Fire Engine 1 to gain safe access to the elevator car, deploying specialized extraction tools as required, and initiate structural stabilization of the elevator car if movement is detected. Provide field first aid through any available openings.\n    *   **Fire Engine 1**: Support Rescue Squad 1 with access operations, maintain communication with trapped occupants, and ensure scene safety.\n    *   **Police Cruiser 1**: Maintain perimeter integrity and manage crowd control, ensuring clear access for emergency personnel.\n    *   **Ambulance A**: Prepare for immediate patient contact and transfer as soon as access is established.\n\n3.  **Extraction, Medical Care & Transport Coordination:**\n    *   **Rescue Squad 1**: Execute safe extraction of all trapped individuals.\n    *   **Ambulance A**: Conduct primary patient assessments, provide life support/stabilization as needed, and coordinate trauma transport for all extracted individuals.\n    *   **Fire Engine 1**: Assist with patient movement, ensure the elevator system is secured post-extraction, and conduct a final safety sweep of the area.\n    *   **Police Cruiser 1**: Assist with patient movement, maintain scene security during extraction and transport, and commence witness/incident logging.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "rescue_elevator_trapped",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: High\n• **Category**: Rescue\n• **Recommended Units**: Fire Engine 1, Rescue Squad 1, Ambulance A, Police Cruiser 1\n• **Rationale**: Specialized rescue is required for trapped individuals, and medical units are needed to address reported panic and potential health issues, with police for scene management.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Fire Engine 1**, • **Rescue Squad 1**, • **Ambulance A**, • **Police Cruiser 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT ID: INC-001 - CATEGORY: RESCUE - ELEVATOR MALFUNCTION**\n\n---\n\n### Crisis Response Playbook: Elevator Rescue Operations\n\n**Objective:** Safely extract 5 individuals trapped in a high-rise office building elevator, manage panic, and provide immediate medical care.\n\n---\n\n1.  **Scene Control & Initial Assessment:**\n    *   **Police Cruiser 1**: Establish and maintain a secure perimeter around the incident area, manage building access, and initiate de-escalation protocols for any panicked individuals.\n    *   **Fire Engine 1**: Establish Incident Command, secure elevator power from the control room, and conduct an immediate assessment of the elevator's location and status.\n    *   **Rescue Squad 1**: Stage specialized elevator extraction equipment and prepare for immediate deployment.\n    *   **Ambulance A**: Stage in a safe, accessible location, preparing medical equipment for patient assessment and stabilization.\n\n2.  **Access, Stabilization & Initial Patient Contact:**\n    *   **Rescue Squad 1**: Coordinate with Fire Engine 1 to gain safe access to the elevator car, deploying specialized extraction tools as required, and initiate structural stabilization of the elevator car if movement is detected. Provide field first aid through any available openings.\n    *   **Fire Engine 1**: Support Rescue Squad 1 with access operations, maintain communication with trapped occupants, and ensure scene safety.\n    *   **Police Cruiser 1**: Maintain perimeter integrity and manage crowd control, ensuring clear access for emergency personnel.\n    *   **Ambulance A**: Prepare for immediate patient contact and transfer as soon as access is established.\n\n3.  **Extraction, Medical Care & Transport Coordination:**\n    *   **Rescue Squad 1**: Execute safe extraction of all trapped individuals.\n    *   **Ambulance A**: Conduct primary patient assessments, provide life support/stabilization as needed, and coordinate trauma transport for all extracted individuals.\n    *   **Fire Engine 1**: Assist with patient movement, ensure the elevator system is secured post-extraction, and conduct a final safety sweep of the area.\n    *   **Police Cruiser 1**: Assist with patient movement, maintain scene security during extraction and transport, and commence witness/incident logging.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Dog stuck high in a dangerous storm drain structure, deep concrete walls, water rising slowly."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (RESCUE)**\n\n1.  **Fire Engine 1 & 2:** Establish Incident Command (IC) and secure a 50-foot perimeter. Conduct immediate hazard assessment, focusing on water level, structural stability of the storm drain, and identifying safe access points.\n2.  **Rescue Squad 1:** Initiate technical rescue assessment. Develop an extraction plan utilizing specialized equipment for confined space/high-angle access and structural stabilization. Fire Engine 1 & 2: Support with lighting, additional personnel, and establish a secondary safety line.\n3.  **Rescue Squad 1:** Execute the extraction plan using specialized tools. Fire Engine 1 & 2: Maintain scene safety, prepare for immediate post-extraction assessment, and ensure safe handling of the animal.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "rescue_storm_drain",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: High\n• **Category**: Rescue\n• **Recommended Units**: Fire Engine 1, Fire Engine 2, Rescue Squad 1\n• **Rationale**: The rising water and dangerous structure necessitate specialized rescue units with technical equipment and personnel to safely extract the animal.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Fire Engine 1**, • **Fire Engine 2**, • **Rescue Squad 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**INCIDENT RESPONSE PLAYBOOK: INC-001 (RESCUE)**\n\n1.  **Fire Engine 1 & 2:** Establish Incident Command (IC) and secure a 50-foot perimeter. Conduct immediate hazard assessment, focusing on water level, structural stability of the storm drain, and identifying safe access points.\n2.  **Rescue Squad 1:** Initiate technical rescue assessment. Develop an extraction plan utilizing specialized equipment for confined space/high-angle access and structural stabilization. Fire Engine 1 & 2: Support with lighting, additional personnel, and establish a secondary safety line.\n3.  **Rescue Squad 1:** Execute the extraction plan using specialized tools. Fire Engine 1 & 2: Maintain scene safety, prepare for immediate post-extraction assessment, and ensure safe handling of the animal.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Accidental lockout of child inside a car on a hot day, keys left inside, child is conscious."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Crisis Response Playbook: INC-001 - Medical**\n\n**Incident:** Accidental lockout of child inside a car on a hot day, keys left inside, child is conscious.\n**Dispatched Units:** Ambulance A, Rescue Squad 1\n\n---\n\n1.  **Rescue Squad 1:** Immediately gain safe access to the child using specialized extraction tools. **Ambulance A:** Prepare for immediate patient assessment upon child's extraction.\n2.  **Ambulance A:** Conduct immediate primary assessment (ABCDE) and initiate life support/stabilization for heat-related illness. **Rescue Squad 1:** Provide immediate assistance with patient care as directed.\n3.  **Ambulance A:** Prepare for immediate transport to the nearest appropriate medical facility, coordinating hospital notification and ETA with Dispatch.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "rescue_child_car_lockout",
+      "agent_data": {
+        "agents": {
+          "guardianroute_simulation": {
+            "agent_id": "guardianroute_simulation",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚨 **Triage Alert: INC-001**\n\n• **Severity**: Critical\n• **Category**: Medical\n• **Recommended Units**: Ambulance A, Rescue Squad 1\n• **Rationale**: A child locked in a hot car is a critical medical emergency requiring immediate extrication and medical assessment to prevent heatstroke.\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "🚒 **Dispatch Confirmed: INC-001**\n\nThe following units are now **En Route**:\n• **Ambulance A**, • **Rescue Squad 1**\n"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "guardianroute_simulation",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "📋 **Crisis Response Playbook for INC-001**:\n\n**Crisis Response Playbook: INC-001 - Medical**\n\n**Incident:** Accidental lockout of child inside a car on a hot day, keys left inside, child is conscious.\n**Dispatched Units:** Ambulance A, Rescue Squad 1\n\n---\n\n1.  **Rescue Squad 1:** Immediately gain safe access to the child using specialized extraction tools. **Ambulance A:** Prepare for immediate patient assessment upon child's extraction.\n2.  **Ambulance A:** Conduct immediate primary assessment (ABCDE) and initiate life support/stabilization for heat-related illness. **Rescue Squad 1:** Provide immediate assistance with patient care as directed.\n3.  **Ambulance A:** Prepare for immediate transport to the nearest appropriate medical facility, coordinating hospital notification and ETA with Dispatch.\n\n--- \n📢 Incident is now **Active**. First responders have been deployed."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
