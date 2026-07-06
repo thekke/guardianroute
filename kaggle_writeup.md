@@ -140,3 +140,8 @@ To evaluate GuardianRoute under continuous high-volume stress, we executed an au
 
 ## 8. Conclusion
 GuardianRoute demonstrates how spec-driven agent development and human-in-the-loop patterns can be applied to high-stakes municipal workflows. By automating low-level classification tasks and coordinating external resources under saturation, the platform reduces administrative overhead and lets dispatchers focus on what they do best: saving lives.
+
+---
+
+## 9. Future Roadmap & Standards Alignment
+For a detailed plan on transitioning GuardianRoute from a capstone-level prototype into an enterprise-ready system, see [roadmap.md](file:///Users/tonythekkedath/Library/CloudStorage/OneDrive-Personal/Projects/googleserverless%20app/guardianroute/roadmap.md) in the project repository. This document details concrete next steps to strengthen the evaluation frameworks, incorporate stochastic discrete-event queueing simulations, build a lifecycle risk register in accordance with ISO/IEC 23894 AI Risk Management standards, and model geographic domain routing constraints.
