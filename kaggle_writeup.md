@@ -1,7 +1,8 @@
 # GuardianRoute: AI Decision-Support & Mutual-Aid Coordination for Emergency Dispatch
 
-* **Capston Track**: Agents for Good
-* **GitHub Repository**: [guardianroute](https://github.com/tonythekkedath/guardianroute) (Municipal Triage & Resource Allocation)
+* **Capstone Track**: Agents for Good
+* **GitHub Repository**: [guardianroute](https://github.com/thekke/guardianroute) (Municipal Triage & Resource Allocation)
+* **Walkthrough Video**: [YouTube Demo](https://youtu.be/o5vgY80M5tA)
 * **Agent Framework**: Google Agent Development Kit (ADK) 2.0
 * **Deployment Target**: Google Cloud Run (Containerized FastAPI)
 
