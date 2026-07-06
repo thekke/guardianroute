@@ -570,19 +570,32 @@ async function handleGuidedDemoScenario() {
         
         let finalIncs = finalState.incidents || [];
         let inc2 = finalIncs[finalIncs.length - 1];
+        let recommendedStr = "";
         if (inc2) {
             activeIncidentId = inc2.id;
             renderConsole();
             renderFeed();
+            
+            const recUnits = inc2.recommended_units || [];
+            if (recUnits.length > 1) {
+                recommendedStr = recUnits.slice(0, -1).join(", ") + " and " + recUnits[recUnits.length - 1];
+            } else if (recUnits.length === 1) {
+                recommendedStr = recUnits[0];
+            } else {
+                recommendedStr = "Ambulance C (Borrowed)";
+            }
+        } else {
+            recommendedStr = "Ambulance C (Borrowed)";
         }
 
         // Pause to let browser repaint before showing alert 3
         await sleep(350);
+        // Final confirmation
         alert(
             "STEP 3: Mutual-Aid Coordination Active!\n\n" +
             "Because local capacity was saturated, the agent automatically initiated cross-jurisdictional borrowing:\n" +
-            "• Ambulance C (Borrowed) and Police Cruiser 3 (Borrowed) have been added to the session.\n" +
-            "• Total fleet scaled from 7 to 11.\n\n" +
+            "• All 4 borrowed responder categories have been added, scaling the total fleet from 7 to 11.\n" +
+            "• " + recommendedStr + " is recommended for this specific incident.\n\n" +
             "You can now review the AI suggested route or perform a custom override!"
         );
 
